@@ -1,0 +1,183 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.typing-area{
+
+  width:min(1050px,100%);
+
+  margin:0 auto;
+
+  background:#16202f;
+
+  border:1px solid #334155;
+
+  border-radius:18px;
+
+  padding:32px 40px;
+
+}
+
+/* ========================= */
+
+.typing-window{
+
+  width:100%;
+
+  overflow:hidden;
+
+}
+
+/* ========================= */
+
+.typing-text{
+
+  font-family:"JetBrains Mono", monospace;
+
+  font-size:30px;
+
+  font-weight:500;
+
+  line-height:1.8;
+
+  letter-spacing:.02em;
+
+  color:#7C8798;
+
+  user-select:none;
+
+  white-space:normal;
+
+  word-break:keep-all;
+
+  overflow:hidden;
+
+  /* ONLY 3 LINES */
+
+  height:5.4em;
+
+}
+
+/* ========================= */
+
+.word{
+
+  display:inline;
+
+}
+
+.space{
+
+  white-space:pre;
+
+}
+
+.char{
+
+  color:#7C8798;
+
+}
+
+.correct{
+
+  color:#ffffff;
+
+}
+
+.incorrect{
+
+  color:#ff5f5f;
+
+}
+
+.cursor{
+
+  display:inline-block;
+
+  width:2px;
+
+  height:1.2em;
+
+  background:#00d4ff;
+
+  vertical-align:middle;
+
+  margin-right:1px;
+
+  animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+  50%{
+
+    opacity:0;
+
+  }
+
+}
+
+/* ========================= */
+
+.hidden-input{
+
+  position:fixed;
+
+  left:-99999px;
+
+  opacity:0;
+
+  pointer-events:none;
+
+}
+
+/* ========================= */
+
+.stats{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  gap:14px;
+
+  margin-top:28px;
+
+}
+
+.stat-card{
+
+  flex:1;
+
+  background:#1d293b;
+
+  border-radius:12px;
+
+  padding:14px;
+
+  text-align:center;
+
+}
+
+.stat-title{
+
+  color:#94a3b8;
+
+  font-size:14px;
+
+}
+
+.stat-value{
+
+  color:white;
+
+  font-size:22px;
+
+  margin-top:6px;
+
+  font-weight:600;
+
+}

@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+#root{
+
+  width:100%;
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:flex-start;
+
+}
+
+.app{
+
+  width:min(1500px,96vw);
+
+  margin:0 auto;
+
+  padding:30px;
+
+}
+
+/* ---------- Top Panel ---------- */
+
+.topbar {
+  background: #1e293b;
+
+  border: 1px solid #334155;
+
+  border-radius: 16px;
+
+  padding: 18px 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 40px;
+}
+
+.topbar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar-item span {
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.topbar-item button {
+  background: #facc15;
+
+  color: black;
+
+  border: none;
+
+  padding: 9px 16px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition: .25s;
+}
+
+.topbar-item button:hover {
+  background: #ec4899;
+  color: white;
+}
+
+.timer {
+  color: #22c55e;
+
+  font-size: 30px;
+
+  font-weight: bold;
+}
+
+/* ---------- Typing Area ---------- */
+
